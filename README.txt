@@ -1,0 +1,1 @@
+Abra index.html o publique la carpeta en GitHub Pages/Netlify.
